@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 from typing import List
-from octo.room import Room
+
+from octo.application.room import Room
 
 
 @dataclass

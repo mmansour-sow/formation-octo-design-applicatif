@@ -1,4 +1,4 @@
-from octo.hotel import Hotel
+from octo.application.hotel import Hotel
 
 
 def test_retrieve_all_hotel_rooms() -> None:
